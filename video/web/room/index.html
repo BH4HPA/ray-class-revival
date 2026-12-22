@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>四班教室</title>
+  <style>
+    @font-face { font-family: 'Chalk'; src: url('assets/LongCang-Regular.ttf'); }
+    html, body { margin: 0; background: #000; overflow: hidden; }
+    #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+    #stage > * { position: absolute; left: 0; top: 0; }
+    #gl, #flat { width: 1920px; height: 1080px; display: block; }
+    #vignette { inset: 0; width: 100%; height: 100%; background: radial-gradient(ellipse at 50% 46%, transparent 52%, rgba(0, 0, 0, 0.62) 100%); pointer-events: none; }
+    #void { inset: 0; width: 100%; height: 100%; background: #000; }
+    #caption { left: 0; right: 0; top: auto; bottom: 92px; width: 100%; text-align: center; color: #f4f2ec; font: 500 40px/1.5 'Songti SC', 'STSong', 'Noto Serif SC', serif; letter-spacing: 3px; text-shadow: 0 0 14px rgba(0, 0, 0, 0.95), 0 2px 5px rgba(0, 0, 0, 0.9); }
+    #credit { left: 0; right: 0; top: auto; bottom: 46px; width: 100%; text-align: center; color: #b9b6ad; font: 400 22px/1.5 'PingFang SC', sans-serif; letter-spacing: 6px; }
+  </style>
+  <script type="importmap">{ "imports": { "three": "/__three/build/three.module.js", "three/addons/": "/__three/examples/jsm/" } }</script>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="gl" width="1920" height="1080"></canvas>
+    <div id="vignette"></div>
+    <canvas id="flat" width="1920" height="1080"></canvas>
+    <div id="void"></div>
+    <div id="caption"></div>
+    <div id="credit"></div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

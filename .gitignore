@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+video/node_modules/
+video/build/
+video/assets/*.wav
+video/assets/*.mp3
+video/assets/*.m4a
+video/*.mp4
